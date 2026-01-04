@@ -1,0 +1,43 @@
+{
+  "name": "redis-leaderboard-service",
+  "version": "1.0.0",
+  "description": "High-performance real-time leaderboard engine using Node.js and Redis Sorted Sets (ZSET) for sub-millisecond latency.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "ts-node src/seed.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebastiankaizer/Redis-Leaderboard-Service.git"
+  },
+  "keywords": [
+    "redis",
+    "leaderboard",
+    "nodejs",
+    "typescript",
+    "performance"
+  ],
+  "author": "Sebastian Kaizer",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sebastiankaizer/Redis-Leaderboard-Service/issues"
+  },
+  "homepage": "https://github.com/sebastiankaizer/Redis-Leaderboard-Service#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "ioredis": "^5.3.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.19",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
